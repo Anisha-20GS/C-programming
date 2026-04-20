@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() {
+    int a[3];
+    char b[3];
+    float c[3];
+    char d[6] = "hello C";
+    printf("int array = %lu bytes\n", sizeof(a));
+    printf("char array = %lu bytes\n", sizeof(b));
+    printf("float array = %lu bytes\n", sizeof(c));
+    printf("string array = %lu bytes\n", sizeof(d));
+    
+    return 0;
+}
